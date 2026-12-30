@@ -1,0 +1,20 @@
+# MATLAB temporary / autosave files
+*.asv
+*.m~
+*.slxc
+*.autosave
+slprj/
+codegen/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
+~$*.pptx

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHARIAL-E2: 5G O-RAN Mobile Notes</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 16px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .header {
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .badge {
+            display: inline-block;
+            background: #e3f2fd;
+            color: #0d47a1;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        h1 { font-size: 20px; color: #111; margin: 8px 0; }
+        h2 { font-size: 16px; color: #0d47a1; border-left: 4px solid #1976d2; padding-left: 8px; margin-top: 24px; }
+        .card {
+            background: #f1f8e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 12px 0;
+            font-size: 14px;
+        }
+        .card-danger {
+            background: #ffebee;
+            border-color: #ffcdd2;
+            color: #b71c1c;
+        }
+        .copy-box {
+            background: #263238;
+            color: #eceff1;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-family: monospace;
+            white-space: pre-wrap;
+            margin: 10px 0;
+            user-select: all;
+        }
+        ul { padding-left: 20px; font-size: 14px; }
+        li { margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="badge">AC4602 • Completed Simulation</span>
+            <h1>GHARIAL-E2: 5G O-RAN Slicing</h1>
+            <p style="color: #666; font-size: 13px; margin: 0;">Chennai Institute of Technology | ECE (ACT)<br>Authors: Mrityun Jay G & Amrita Kiran S | Guide: Dr. K. Anand</p>
+        </div>
+
+        <h2>30-Second Elevator Pitch</h2>
+        <div class="card">
+            "Sir, 5G networks serve video (eMBB), emergency (URLLC), and IoT (mMTC). Static slicing fails during emergency bursts (11.67 ms latency spike), and unshielded pure DRL crashes to 31.56 ms during exploration. Our GHARIAL-E2 O-RAN Near-RT RIC xApp uses a Deterministic Safety Shield to keep URLLC latency at 0.00 ms with 0 SLA breaches, while our published 64-bit Memristor PUF and TRNG primitives verify every E2 packet (200/200) and quarantine rogue nodes (HD = 40.6%)."
+        </div>
+
+        <h2>The 3 Pillars of GHARIAL-E2</h2>
+        <ul>
+            <li><strong>Pillar 1 (5G Radio & Queues):</strong> 100 PRBs (20 MHz carrier) over 10 ms scheduling slots.</li>
+            <li><strong>Pillar 2 (The Safety Shield):</strong> <code>N_min = ceil(Q / (C * 1.0 ms))</code> overrides unsafe actions in &lt;0.1 ms to guarantee 0 SLA breaches.</li>
+            <li><strong>Pillar 3 (Memristor Security):</strong> 64-bit PUF fingerprint &amp; 32-bit TRNG nonces secure the O-RAN E2 interface.</li>
+        </ul>
+
+        <h2>Verified MATLAB 3-Way Benchmark Results (200 Slots)</h2>
+        <div class="card card-danger">
+            <strong>Static (50/30/20):</strong> Peak 11.67 ms | 9 breaches | 95.5% SLA compliance<br>
+            <strong>Pure DRL (Unshielded):</strong> Peak 31.56 ms | 7 breaches | 96.5% SLA compliance
+        </div>
+        <div class="card">
+            <strong>GHARIAL-E2 (Proposed):</strong> Peak 0.00 ms | 0 breaches | 100.0% SLA compliance | 39.83 Mbps eMBB | 200/200 E2 Auth
+        </div>
+
+        <h2>Copy-Paste Prompt to Continue on Mobile AI</h2>
+        <div class="copy-box">I am working on my college 5G project (Course AC4602 at CIT under Dr. K. Anand).
+Project Name: GHARIAL-E2
+Official Title: "Zero-Trust Safe-DRL: Memristor-Secured O-RAN Near-RT RIC xApp for Dynamic Network Slicing with Latency Guarantees"
+All 7 MATLAB steps are complete and verified:
+- Static Slicing (50/30/20): 11.67 ms peak, 9 breaches, 95.5% compliance
+- Unshielded Pure DRL: 31.56 ms peak, 7 breaches, 96.5% compliance
+- GHARIAL-E2 (Proposed): 0.00 ms peak, 0 breaches, 100.0% compliance, 39.83 Mbps eMBB, 200/200 E2 auth
+- Security Test: Legit gNodeB PASS (Nonce 0x863CF2A0), Replay BLOCKED, Rogue QUARANTINED (HD=40.6%)
+Please help me rehearse viva questions and explanations.</div>
+    </div>
+</body>
+</html>
