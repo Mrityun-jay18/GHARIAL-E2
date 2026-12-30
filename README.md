@@ -159,7 +159,7 @@ This repository integrates hardware security primitives from our co-authored res
 - **Amrita Kiran S** — `amritakirans.act2024@citchennai.net`
 - **Faculty Advisor:** Dr. K. Anand, M.E., Ph.D. — `anandk.ece@citchennai.net`
 
-*Push target: `https://github.com/YOUR_MRITYUN_USERNAME/GHARIAL-E2.git`*
+*Push target: `https://github.com/Mrityun-jay18/GHARIAL-E2.git`*
 
 ## License
 
